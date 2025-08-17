@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Prompt Example</h2>
+    <p id="para"></p>
+    <button onclick="usePrompt()">Add Name</button>
+    <script>
+        function usePrompt(){
+            var a= prompt("What is your Name:");
+            document.getElementById("para").innerHTML= 'Name:'+a;
+        }
+    </script>
+</body>
+</html>
